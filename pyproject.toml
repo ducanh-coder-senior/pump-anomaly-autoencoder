@@ -1,0 +1,45 @@
+[project]
+name = "pump-anomaly-autoencoder"
+version = "1.0.0"
+description = "Phát hiện bất thường trên tín hiệu áp suất, nhiệt độ, mức và dòng điện của bơm xuất P-101 bằng mạng nơ-ron Autoencoder"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Đinh Đức Anh" },
+    { name = "Nguyễn Văn Tú" },
+    { name = "Lê Thị Linh" },
+    { name = "Nguyễn Thị Hà" },
+]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.11",
+    "pandas>=2.2",
+    "scikit-learn>=1.4",
+    "joblib>=1.3",
+    "torch>=2.2",
+    "streamlit>=1.60",
+    "altair>=5.0",
+    "matplotlib>=3.8",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "playwright>=1.45"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["e2e: kiểm thử giao diện bằng trình duyệt thật (Playwright), chạy riêng với: pytest -m e2e"]
+addopts = "-m \"not e2e\" -p no:cacheprovider"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["core", "ui"]

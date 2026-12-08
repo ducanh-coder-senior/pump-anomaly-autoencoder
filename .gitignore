@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Ảnh chụp sinh ra khi chạy kiểm thử giao diện
+results/e2e/
+
+# Ghi chú cá nhân
+docs/GIAI_THICH_DE_BAO_VE.md
+
+# Trình soạn thảo, hệ điều hành
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+~$*

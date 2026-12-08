@@ -1,0 +1,102 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "vang": {
+  "precision": {
+   "mean": 1.0,
+   "std": 0.0
+  },
+  "recall": {
+   "mean": 0.1566510781037133,
+   "std": 0.0708502233352039
+  },
+  "f1": {
+   "mean": 0.2658330118950062,
+   "std": 0.10284033507602772
+  },
+  "fpr": {
+   "mean": 0.0,
+   "std": 0.0
+  },
+  "runs": {
+   "mean": 0.0,
+   "std": 0.0
+  },
+  "lat_median": 16.083333333333336,
+  "lat_p90": 159.33333333333331,
+  "det": 26,
+  "n_real": 80,
+  "fa": 0,
+  "n_norm": 5
+ },
+ "do": {
+  "precision": {
+   "mean": 1.0,
+   "std": 0.0
+  },
+  "recall": {
+   "mean": 0.04289492499699306,
+   "std": 0.022918240163656952
+  },
+  "f1": {
+   "mean": 0.08152633828734615,
+   "std": 0.041812409481833186
+  },
+  "fpr": {
+   "mean": 0.0,
+   "std": 0.0
+  },
+  "runs": {
+   "mean": 0.0,
+   "std": 0.0
+  },
+  "lat_median": 12.5,
+  "lat_p90": 75.69999999999999,
+  "det": 10,
+  "n_real": 80,
+  "fa": 0,
+  "n_norm": 5
+ },
+ "nguong": {
+  "PT-101": {
+   "vang": 6.8,
+   "do": 7.4
+  },
+  "TT-101": {
+   "vang": 60.0,
+   "do": 70.0
+  },
+  "LT-101": {
+   "vang": 85.0,
+   "do": 95.0
+  },
+  "II-101": {
+   "vang": 36.0,
+   "do": 40.0
+  }
+ },
+ "theo_loai_vang": {
+  "impeller_degradation": 0,
+  "sensor_drift": 0,
+  "regime_change": 0,
+  "sensor_gain": 1,
+  "sensor_stuck": 0,
+  "sensor_saturation": 0,
+  "bearing_wear": 3,
+  "suction_starvation": 0,
+  "cooling_failure": 4,
+  "sensor_spikes": 5,
+  "pipe_leak": 0,
+  "sensor_offset": 1,
+  "lubrication_loss": 5,
+  "cavitation": 2,
+  "valve_blockage": 5,
+  "sensor_dropout": 0,
+  "sensor_lag": 0
+ }
+}
