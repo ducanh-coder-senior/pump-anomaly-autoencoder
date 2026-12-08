@@ -78,8 +78,8 @@ Số liệu đầy đủ nằm trong [`results/experiment.json`](results/experim
 Yêu cầu Python 3.11 trở lên.
 
 ```bash
-git clone __REPO_URL__.git
-cd __REPO_NAME__
+git clone https://github.com/ducanh-coder-senior/pump-anomaly-autoencoder.git
+cd pump-anomaly-autoencoder
 python -m pip install -r requirements.txt
 ```
 
